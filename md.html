@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        header {
+            background: #007bff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            margin: 5px 0 0;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        section h2 {
+            margin-top: 0;
+            font-size: 1.8em;
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            display: inline-block;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin: 10px 0;
+        }
+
+        .skills, .experience, .education {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .skills li, .experience li, .education li {
+            padding: 10px;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .contact a {
+            text-decoration: none;
+            background: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .contact a:hover {
+            background: #0056b3;
+        }
+
+        footer {
+            text-align: center;
+            background: #007bff;
+            color: white;
+            padding: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .skills, .experience, .education {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header Section -->
+    <header>
+        <h1>John Doe</h1>
+        <p>Full Stack Developer</p>
+    </header>
+
+    <!-- Contact Section -->
+    <section>
+        <h2>Contact</h2>
+        <div class="contact">
+            <a href="mailto:john.doe@example.com">Email</a>
+            <a href="https://www.linkedin.com/in/john-doe" target="_blank">LinkedIn</a>
+            <a href="https://github.com/johndoe" target="_blank">GitHub</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section>
+        <h2>About Me</h2>
+        <p>I am a dedicated full-stack developer with 5+ years of experience building scalable web applications using modern technologies like React, Node.js, and Python. My passion lies in solving complex problems and creating user-centric solutions.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <h2>Skills</h2>
+        <ul class="skills">
+            <li>HTML, CSS, JavaScript</li>
+            <li>React, Angular</li>
+            <li>Node.js, Express.js</li>
+            <li>Python, Django</li>
+            <li>SQL, MongoDB</li>
+            <li>Git, Docker</li>
+        </ul>
+    </section>
+
+    <!-- Experience Section -->
+    <section>
+        <h2>Experience</h2>
+        <ul class="experience">
+            <li>
+                <strong>Senior Developer</strong><br>
+                ABC Tech | 2020 - Present<br>
+                <em>Leading a team of 10 developers to build cloud-based applications.</em>
+            </li>
+            <li>
+                <strong>Frontend Developer</strong><br>
+                XYZ Solutions | 2018 - 2020<br>
+                <em>Developed responsive interfaces for e-commerce platforms.</em>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Education Section -->
+    <section>
+        <h2>Education</h2>
+        <ul class="education">
+            <li>
+                <strong>Bachelor of Computer Science</strong><br>
+                University of Technology | 2014 - 2018
+            </li>
+            <li>
+                <strong>Certified Web Developer</strong><br>
+                Online Certification | 2019
+            </li>
+        </ul>
+    </section>
+
+</div>
+
+<!-- Footer Section -->
+<footer>
+    <p>&copy; 2024 John Doe. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
